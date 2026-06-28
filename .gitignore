@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Generated previews and publish bundles
+examples/previews/
+examples/assets/
+examples/publish/
+docs/blog/previews/
+docs/blog/publish/
+docs/blog/assets/
+
+# Local secrets
+.env
+.env.*
+!.env.example
